@@ -10,3 +10,6 @@ nav:
   - Матеріали та комплектація: materials.md
   - Випробування та надійність: testing.md
   - Маркування, консервація, пакування: delivery.md
+markdown_extensions:
+  - admonition
+  - tables
