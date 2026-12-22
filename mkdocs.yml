@@ -1,6 +1,12 @@
-site_name: My Docs
+site_name: Засувка клинова Z40Y DN 50 PN 16,0 МПа
+site_description: Технічна документація на клинову фланцеву засувку Z40Y (DN 50, PN 16,0 МПа)
 theme:
   name: material
+  language: uk
 nav:
-  - Главная: index.md
-  - Задвижка: valve_ZJB20.md
+  - Головна: index.md
+  - Загальний опис: opis.md
+  - Технічні характеристики: specs.md
+  - Матеріали та комплектація: materials.md
+  - Випробування та надійність: testing.md
+  - Маркування, консервація, пакування: delivery.md

@@ -1,17 +1,18 @@
-# Моя документация
+# Засувка клинова Z40Y, DN 50, PN 16,0 МПа
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Навчальний проєкт з документації за підходом **Docs-as-Code**: текст у Markdown, історія змін у Git, сайт збирається MkDocs (тема Material) і публікується на GitHub Pages.
 
-## Commands
+Матеріал: технічний паспорт на клинову фланцеву засувку з висувним шпинделем із вуглецевої сталі (виготовлення 2025 р.).
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Розділи
 
-## Project layout
+| Розділ | Зміст |
+|---|---|
+| [Загальний опис](opis.md) | Призначення, конструкція, перелік деталей |
+| [Технічні характеристики](specs.md) | Розміри, тиск, температури, додаткові вимоги |
+| [Матеріали та комплектація](materials.md) | Матеріали деталей, комплект монтажних частин |
+| [Випробування та надійність](testing.md) | Тиски випробувань, термін служби, відмови, граничні стани |
+| [Маркування, консервація, пакування](delivery.md) | Маркування, фарбування, консервація, упаковка |
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+!!! note "Про цей сайт"
+    Вихідні тексти зберігаються у репозиторії GitHub, кожна зміна фіксується окремим commit.
